@@ -1,8 +1,8 @@
 {
   "status": "insufficient_history",
   "model": "SARIMAX(1,1,1)x(1,0,0,7)",
-  "available_daily_observations": 16,
+  "available_daily_observations": 17,
   "required_daily_observations": 60,
-  "latest_observation_date": "2026-12-01",
+  "latest_observation_date": "2026-12-02",
   "reason": "A weekly seasonal model is held back until at least 60 actual daily snapshots exist."
 }
